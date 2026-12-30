@@ -4,6 +4,18 @@ Simple ATE 面向自动测试程序的开发、调试和执行。测试开发人
 
 当前为需求与设计草案，尚未确定首版交付范围和技术方案。
 
+## 架构图导读
+
+![Studio 发布测试程序包，两种 Runner 独立执行，Headless 不加载 GUI](figures/architecture.svg)
+
+从[产品架构](figures/architecture.svg)进入三个具体场景。
+
+- [程序包与执行](figures/package-execution.svg)展示空载和带载测量、超限与读取异常，对照[首个可用版本](development-plan.md#首个可用版本)。
+- [多工位调用](figures/station-calls.svg)展示同一测试项的两份采样进度，详见[定义与调用](test-items.md#定义与调用)。
+- [设备生命周期](figures/device-lifecycle.svg)展示两个设备会话如何共用一条总线，详见[四个标准操作](device-communication.md#四个标准操作)。
+
+## 文档导航
+
 领域开发人员可以编写扩展包，将一类测试所需的步骤、编排工具和执行能力一起接入平台。例如，GUI 自动化扩展在编辑“点击控件”步骤时提供选取器。调试和独立执行时，步骤使用已保存的定位条件自动查找控件，无需选取器。
 
 | 阅读目的                                                               | 文档                                                                 |

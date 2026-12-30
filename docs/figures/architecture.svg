@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 824" width="1200" height="824" role="img" aria-labelledby="title desc" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+  <title id="title">Studio 负责开发，Runner 独立执行</title>
+  <desc id="desc">Studio 发布同一版本程序包，GUI 与 Headless Runner 分别执行。两种入口共享执行规则，使用台架和记录能力。Headless 不依赖界面。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#526b80"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="824" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+  <g id="heading">
+    <rect x="40" y="34" width="7" height="72" rx="3" fill="#006e66" stroke="none" stroke-width="1.5"/>
+    <text x="65" y="54" font-size="18" fill="#006e66" font-weight="700" text-anchor="start">SIMPLE ATE     /     01     产品架构</text>
+    <text x="64" y="103" font-size="36" fill="#132c44" font-weight="700" text-anchor="start">Studio 负责开发，Runner 独立执行</text>
+    <text x="1158" y="53" font-size="18" fill="#415d73" font-weight="400" text-anchor="end">设计草案</text>
+    <path d="M40 131 H1160" fill="none" stroke="#ccd9e3" stroke-width="1.5"/>
+  </g>
+  <g id="authoring">
+    <rect x="40" y="162" width="330" height="152" rx="14" fill="#eaf1ff" stroke="none" stroke-width="1.5"/>
+    <text x="63" y="201" font-size="25" fill="#2358ad" font-weight="700" text-anchor="start">ATE Studio</text>
+    <text x="63" y="238" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">编排流程、开发驱动与算法</text>
+    <text x="63" y="269" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">本地调试、设计监视视图</text>
+    <path d="M370 238 H462" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <text x="415" y="219" font-size="19" fill="#415d73" font-weight="400" text-anchor="middle">发布</text>
+    <rect x="466" y="162" width="266" height="152" rx="14" fill="#fff2dc" stroke="none" stroke-width="1.5"/>
+    <text x="489" y="201" font-size="25" fill="#94500b" font-weight="700" text-anchor="start">测试程序包</text>
+    <text x="489" y="238" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">流程、脚本与版本</text>
+    <text x="489" y="269" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">依赖声明、视图资源</text>
+    <path d="M732 238 H792 V196 H849" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M792 238 V280 H849" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="852" y="162" width="308" height="68" rx="14" fill="#e2f5ef" stroke="none" stroke-width="1.5"/>
+    <text x="1006" y="204" font-size="21" fill="#006e66" font-weight="700" text-anchor="middle">GUI Runner · 监视与执行</text>
+    <rect x="852" y="246" width="308" height="68" rx="14" fill="#e2f5ef" stroke="none" stroke-width="1.5"/>
+    <text x="1006" y="288" font-size="21" fill="#006e66" font-weight="700" text-anchor="middle">Headless Runner · 直启</text>
+  </g>
+  <g id="execution">
+    <path d="M1160 196 H1178 V344 H1006" fill="none" stroke="#526b80" stroke-width="2.5"/>
+    <path d="M1006 314 V344 H906 V374" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="40" y="378" width="1120" height="120" rx="14" fill="#132c44" stroke="none" stroke-width="1.5"/>
+    <text x="67" y="426" font-size="28" fill="#ffffff" font-weight="700" text-anchor="start">ATE 执行逻辑</text>
+    <text x="67" y="464" font-size="19" fill="#b7d5e8" font-weight="400" text-anchor="start">两种入口遵循相同规则</text>
+    <path d="M365 403 V473" fill="none" stroke="#59758c" stroke-width="2"/>
+    <text x="504" y="426" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">执行前检查</text>
+    <text x="504" y="464" font-size="19" fill="#b7d5e8" font-weight="400" text-anchor="middle">依赖、角色与绑定</text>
+    <text x="764" y="426" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">流程与调试</text>
+    <text x="764" y="464" font-size="19" fill="#b7d5e8" font-weight="400" text-anchor="middle">工位、调用与断点</text>
+    <text x="1023" y="426" font-size="24" fill="#ffffff" font-weight="700" text-anchor="middle">判定与清理</text>
+    <text x="1023" y="464" font-size="19" fill="#b7d5e8" font-weight="400" text-anchor="middle">限值、异常与停止</text>
+  </g>
+  <g id="services">
+    <path d="M216 498 V550" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M600 498 V550" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M984 498 V550" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="40" y="554" width="352" height="140" rx="14" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+    <text x="63" y="593" font-size="25" fill="#16364f" font-weight="700" text-anchor="start">台架与设备</text>
+    <text x="63" y="630" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">分配角色和端子，协调共享资源</text>
+    <text x="63" y="661" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">通过驱动访问设备或仿真端点</text>
+    <rect x="424" y="554" width="352" height="140" rx="14" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+    <text x="447" y="593" font-size="25" fill="#16364f" font-weight="700" text-anchor="start">过程与结果</text>
+    <text x="447" y="630" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">记录工位、运行、调用和版本</text>
+    <text x="447" y="661" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">关联原始波形、日志与截图</text>
+    <rect x="808" y="554" width="352" height="140" rx="14" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+    <text x="831" y="593" font-size="25" fill="#16364f" font-weight="700" text-anchor="start">运行控制</text>
+    <text x="831" y="630" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">本地控制与远程调试分阶段接入</text>
+    <text x="831" y="661" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">关闭 Studio 后仍可独立执行</text>
+  </g>
+  <g id="libraries">
+    <rect x="40" y="728" width="1120" height="64" rx="12" fill="#e2f5ef" stroke="none" stroke-width="1.5"/>
+    <text x="62" y="768" font-size="21" fill="#006e66" font-weight="700" text-anchor="start">libsimple 公开能力</text>
+    <text x="302" y="768" font-size="19" fill="#16364f" font-weight="400" text-anchor="start">执行端复用测试引擎、结果与通信。界面端按需使用 NativeGui，Headless 不加载 GUI。</text>
+  </g>
+</svg>

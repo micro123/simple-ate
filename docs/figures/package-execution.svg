@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="1200" height="880" role="img" aria-labelledby="title desc" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+  <title id="title">DC-DC 测试：同一程序包，两种启动方式</title>
+  <desc id="desc">以 M3 的 DC-DC 测试为例。两个 Runner 各自运行相同程序，先空载后带载。带载超时不产生平均值，保留空载结果。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#526b80"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="880" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+  <g id="heading">
+    <rect x="40" y="34" width="7" height="72" rx="3" fill="#006e66" stroke="none" stroke-width="1.5"/>
+    <text x="65" y="54" font-size="18" fill="#006e66" font-weight="700" text-anchor="start">SIMPLE ATE     /     02     程序包与执行</text>
+    <text x="64" y="103" font-size="36" fill="#132c44" font-weight="700" text-anchor="start">DC-DC 测试：同一程序包，两种启动方式</text>
+    <text x="1158" y="53" font-size="18" fill="#415d73" font-weight="400" text-anchor="end">设计草案</text>
+    <path d="M40 131 H1160" fill="none" stroke="#ccd9e3" stroke-width="1.5"/>
+  </g>
+  <g id="package">
+    <rect x="40" y="160" width="342" height="132" rx="14" fill="#eaf1ff" stroke="none" stroke-width="1.5"/>
+    <text x="63" y="199" font-size="25" fill="#2358ad" font-weight="700" text-anchor="start">01  编排与调试</text>
+    <text x="63" y="236" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">共用子流程设置负载并等待稳定</text>
+    <text x="63" y="267" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">本地使用虚拟仪器验证流程</text>
+    <path d="M382 226 H421" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="425" y="160" width="307" height="132" rx="14" fill="#fff2dc" stroke="none" stroke-width="1.5"/>
+    <text x="448" y="199" font-size="25" fill="#94500b" font-weight="700" text-anchor="start">02  发布与检查</text>
+    <text x="448" y="236" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">固定流程、依赖和版本</text>
+    <text x="448" y="267" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">执行前核对所需设备角色</text>
+    <path d="M732 226 H770 V190 H807" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M770 226 V262 H807" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="811" y="160" width="349" height="60" rx="10" fill="#e2f5ef" stroke="none" stroke-width="1.5"/>
+    <rect x="811" y="232" width="349" height="60" rx="10" fill="#e2f5ef" stroke="none" stroke-width="1.5"/>
+    <text x="985" y="198" font-size="21" fill="#006e66" font-weight="700" text-anchor="middle">GUI Runner  显示实时读数</text>
+    <text x="985" y="270" font-size="20" fill="#006e66" font-weight="700" text-anchor="middle">Headless Runner  启动即执行</text>
+  </g>
+  <g id="measure">
+    <text x="40" y="349" font-size="25" fill="#132c44" font-weight="700" text-anchor="start">03  每次运行都按相同顺序测量</text>
+    <text x="1158" y="349" font-size="20" fill="#415d73" font-weight="400" text-anchor="end">合格区间  11.40 V ≤ 平均电压 ≤ 12.60 V</text>
+    <rect x="40" y="376" width="1120" height="102" rx="14" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+    <text x="144" y="417" font-size="24" fill="#2358ad" font-weight="700" text-anchor="middle">初始化</text>
+    <text x="144" y="451" font-size="20" fill="#16364f" font-weight="400" text-anchor="middle">打开模拟设备</text>
+    <text x="430" y="417" font-size="24" fill="#2358ad" font-weight="700" text-anchor="middle">空载  0 A</text>
+    <text x="430" y="451" font-size="20" fill="#16364f" font-weight="400" text-anchor="middle">稳定后读三次</text>
+    <text x="728" y="417" font-size="24" fill="#2358ad" font-weight="700" text-anchor="middle">带载  2 A</text>
+    <text x="728" y="451" font-size="20" fill="#16364f" font-weight="400" text-anchor="middle">稳定后读三次</text>
+    <text x="1030" y="417" font-size="24" fill="#2358ad" font-weight="700" text-anchor="middle">记录与清理</text>
+    <text x="1030" y="451" font-size="20" fill="#16364f" font-weight="400" text-anchor="middle">保留有效结果</text>
+    <path d="M244 427 h77" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M535 427 h77" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M832 427 h77" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+  </g>
+  <g id="scenarios">
+    <text x="40" y="537" font-size="25" fill="#132c44" font-weight="700" text-anchor="start">04  对照两种 Runner 的预期结果</text>
+    <text x="1158" y="537" font-size="19" fill="#415d73" font-weight="400" text-anchor="end">三组模拟输入，数值为带载平均电压</text>
+    <rect x="40" y="562" width="352" height="186" rx="14" fill="#e2f5ef" stroke="none" stroke-width="1.5"/>
+    <text x="62" y="599" font-size="21" fill="#006e66" font-weight="700" text-anchor="start">正常</text>
+    <text x="62" y="651" font-size="32" fill="#006e66" font-weight="700" text-anchor="start">11.80 V</text>
+    <text x="62" y="690" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">两项合格</text>
+    <text x="62" y="723" font-size="19" fill="#415d73" font-weight="400" text-anchor="start">已完成测量  2 项</text>
+    <rect x="424" y="562" width="352" height="186" rx="14" fill="#fff2dc" stroke="none" stroke-width="1.5"/>
+    <text x="446" y="599" font-size="21" fill="#94500b" font-weight="700" text-anchor="start">带载超限</text>
+    <text x="446" y="651" font-size="32" fill="#94500b" font-weight="700" text-anchor="start">11.30 V</text>
+    <text x="446" y="690" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">低于下限 0.10 V，带载不合格</text>
+    <text x="446" y="723" font-size="19" fill="#415d73" font-weight="400" text-anchor="start">已完成测量  2 项</text>
+    <rect x="808" y="562" width="352" height="186" rx="14" fill="#ffefec" stroke="none" stroke-width="1.5"/>
+    <text x="830" y="599" font-size="21" fill="#a83e38" font-weight="700" text-anchor="start">带载第二次读取超时</text>
+    <text x="830" y="651" font-size="32" fill="#a83e38" font-weight="700" text-anchor="start">无有效平均值</text>
+    <text x="830" y="690" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">保留空载结果，记录失败位置</text>
+    <text x="830" y="723" font-size="19" fill="#415d73" font-weight="400" text-anchor="start">已完成测量  1 项</text>
+  </g>
+  <rect x="40" y="779" width="1120" height="68" rx="12" fill="#132c44" stroke="none" stroke-width="1.5"/>
+  <text x="65" y="822" font-size="22" fill="#95e6d9" font-weight="700" text-anchor="start">共同预期</text>
+  <text x="245" y="822" font-size="21" fill="#ffffff" font-weight="400" text-anchor="start">空载平均值为 12.00 V。结束时关闭模拟输出、释放设备，并核对清理记录。</text>
+</svg>

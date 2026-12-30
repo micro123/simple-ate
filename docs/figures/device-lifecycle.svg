@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 868" width="1200" height="868" role="img" aria-labelledby="title desc" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
+  <title id="title">一条共享总线，两个独立设备会话</title>
+  <desc id="desc">以两个节点共享 CAN 适配器为例。连接上下文持有适配器，设备会话分别持有订阅，操作持有本次请求。关闭一个会话不能提前释放共享链路。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 1 L10 5 L0 9 Z" fill="#526b80"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="868" rx="0" fill="#ffffff" stroke="none" stroke-width="1.5"/>
+  <g id="heading">
+    <rect x="40" y="34" width="7" height="72" rx="3" fill="#006e66" stroke="none" stroke-width="1.5"/>
+    <text x="65" y="54" font-size="18" fill="#006e66" font-weight="700" text-anchor="start">SIMPLE ATE     /     04     资源生命周期</text>
+    <text x="64" y="103" font-size="36" fill="#132c44" font-weight="700" text-anchor="start">一条共享总线，两个独立设备会话</text>
+    <text x="1158" y="53" font-size="18" fill="#415d73" font-weight="400" text-anchor="end">设计草案</text>
+    <path d="M40 131 H1160" fill="none" stroke="#ccd9e3" stroke-width="1.5"/>
+  </g>
+  <g id="ownership">
+    <text x="40" y="180" font-size="24" fill="#132c44" font-weight="700" text-anchor="start">运行时持有资源，驱动按传入的上下文操作</text>
+    <text x="1159" y="180" font-size="19" fill="#415d73" font-weight="400" text-anchor="end">示例  /  CAN 共享通道</text>
+    <rect x="40" y="273" width="303" height="146" rx="14" fill="#eaf1ff" stroke="none" stroke-width="1.5"/>
+    <text x="63" y="312" font-size="25" fill="#2358ad" font-weight="700" text-anchor="start">连接上下文</text>
+    <text x="63" y="349" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">持有适配器与共享通道</text>
+    <text x="63" y="380" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">底层句柄只有一个所有者</text>
+    <path d="M343 346 H383 V273 H419" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <path d="M383 346 V421 H419" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="423" y="211" width="332" height="122" rx="14" fill="#e2f5ef" stroke="none" stroke-width="1.5"/>
+    <text x="446" y="250" font-size="25" fill="#006e66" font-weight="700" text-anchor="start">设备会话 A</text>
+    <text x="446" y="287" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">节点 A 的寻址信息与专属订阅</text>
+    <path d="M755 273 H827" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="831" y="211" width="329" height="122" rx="14" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+    <text x="854" y="250" font-size="25" fill="#16364f" font-weight="700" text-anchor="start">本次操作 A</text>
+    <text x="854" y="287" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">请求、缓冲区与回调状态</text>
+    <rect x="423" y="359" width="332" height="122" rx="14" fill="#e2f5ef" stroke="none" stroke-width="1.5"/>
+    <text x="446" y="398" font-size="25" fill="#006e66" font-weight="700" text-anchor="start">设备会话 B</text>
+    <text x="446" y="435" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">节点 B 的寻址信息与专属订阅</text>
+    <path d="M755 421 H827" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="831" y="359" width="329" height="122" rx="14" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
+    <text x="854" y="398" font-size="25" fill="#16364f" font-weight="700" text-anchor="start">本次操作 B</text>
+    <text x="854" y="435" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">请求、缓冲区与回调状态</text>
+  </g>
+  <g id="release">
+    <text x="40" y="544" font-size="24" fill="#132c44" font-weight="700" text-anchor="start">释放顺序取决于在途操作和剩余使用者</text>
+    <rect x="40" y="575" width="253" height="135" rx="14" fill="#fff2dc" stroke="none" stroke-width="1.5"/>
+    <text x="56" y="612" font-size="20" fill="#94500b" font-weight="700" text-anchor="start">1  Connect 与 Open</text>
+    <text x="56" y="653" font-size="19" fill="#16364f" font-weight="400" text-anchor="start">取得通道使用权</text>
+    <text x="56" y="685" font-size="19" fill="#16364f" font-weight="400" text-anchor="start">打开 A、B 两个会话</text>
+    <path d="M293 641 h31" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="329" y="575" width="253" height="135" rx="14" fill="#fff2dc" stroke="none" stroke-width="1.5"/>
+    <text x="345" y="612" font-size="20" fill="#94500b" font-weight="700" text-anchor="start">2  Close 会话 A</text>
+    <text x="345" y="653" font-size="19" fill="#16364f" font-weight="400" text-anchor="start">停止接收新操作</text>
+    <text x="345" y="685" font-size="19" fill="#16364f" font-weight="400" text-anchor="start">等待回调和订阅结束</text>
+    <path d="M582 641 h31" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="618" y="575" width="253" height="135" rx="14" fill="#fff2dc" stroke="none" stroke-width="1.5"/>
+    <text x="634" y="612" font-size="20" fill="#94500b" font-weight="700" text-anchor="start">3  Disconnect</text>
+    <text x="634" y="653" font-size="19" fill="#16364f" font-weight="400" text-anchor="start">归还 A 的使用权</text>
+    <text x="634" y="685" font-size="19" fill="#16364f" font-weight="400" text-anchor="start">B 仍在使用，保留连接</text>
+    <path d="M871 641 h31" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
+    <rect x="907" y="575" width="253" height="135" rx="14" fill="#fff2dc" stroke="none" stroke-width="1.5"/>
+    <text x="923" y="612" font-size="20" fill="#94500b" font-weight="700" text-anchor="start">4  最后一个使用者</text>
+    <text x="923" y="653" font-size="19" fill="#16364f" font-weight="400" text-anchor="start">B 关闭会话并断开后</text>
+    <text x="923" y="685" font-size="19" fill="#16364f" font-weight="400" text-anchor="start">所有者关闭底层链路</text>
+  </g>
+  <rect x="40" y="741" width="1120" height="68" rx="12" fill="#132c44" stroke="none" stroke-width="1.5"/>
+  <text x="65" y="784" font-size="22" fill="#95e6d9" font-weight="700" text-anchor="start">停止待确认</text>
+  <text x="245" y="784" font-size="21" fill="#ffffff" font-weight="400" text-anchor="start">超时后保留相关句柄与驱动版本，禁止提前交接。确认停止后再继续释放。</text>
+  <text x="600" y="846" font-size="19" fill="#415d73" font-weight="400" text-anchor="middle">设备输出是否已停止须按台架规则单独核对。关闭会话本身不能证明输出已关闭。</text>
+</svg>
