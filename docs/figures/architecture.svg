@@ -11,7 +11,7 @@
     <rect x="40" y="34" width="7" height="72" rx="3" fill="#006e66" stroke="none" stroke-width="1.5"/>
     <text x="65" y="54" font-size="18" fill="#006e66" font-weight="700" text-anchor="start">SIMPLE ATE     /     01     产品架构</text>
     <text x="64" y="103" font-size="36" fill="#132c44" font-weight="700" text-anchor="start">Studio 负责开发，Runner 独立执行</text>
-    <text x="1158" y="53" font-size="18" fill="#415d73" font-weight="400" text-anchor="end">设计草案</text>
+    <text x="1158" y="53" font-size="18" fill="#415d73" font-weight="400" text-anchor="end">目标架构  /  M1 已验证 Studio 本地运行</text>
     <path d="M40 131 H1160" fill="none" stroke="#ccd9e3" stroke-width="1.5"/>
   </g>
   <g id="authoring">
