@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 880" width="1200" height="880" role="img" aria-labelledby="title desc" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
   <title id="title">DC-DC 测试：同一程序包，两种启动方式</title>
-  <desc id="desc">以 M3 的 DC-DC 测试为例。两个 Runner 各自运行相同程序，先空载后带载。带载超时不产生平均值，保留空载结果。</desc>
+  <desc id="desc">以 M3 的 DC-DC 测试为例。两个 Runner 各自运行相同程序，先空载后带载；GUI 使用默认监视，保存结果并导出 JSON/CSV。带载超时不产生平均值，保留空载结果。</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
       <path d="M0 1 L10 5 L0 9 Z" fill="#526b80"/>
@@ -28,7 +28,7 @@
     <path d="M770 226 V262 H807" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
     <rect x="811" y="160" width="349" height="60" rx="10" fill="#e2f5ef" stroke="none" stroke-width="1.5"/>
     <rect x="811" y="232" width="349" height="60" rx="10" fill="#e2f5ef" stroke="none" stroke-width="1.5"/>
-    <text x="985" y="198" font-size="21" fill="#006e66" font-weight="700" text-anchor="middle">GUI Runner  显示实时读数</text>
+    <text x="985" y="198" font-size="21" fill="#006e66" font-weight="700" text-anchor="middle">GUI Runner  默认监视视图</text>
     <text x="985" y="270" font-size="20" fill="#006e66" font-weight="700" text-anchor="middle">Headless Runner  启动即执行</text>
   </g>
   <g id="measure">
@@ -42,7 +42,7 @@
     <text x="728" y="417" font-size="24" fill="#2358ad" font-weight="700" text-anchor="middle">带载  2 A</text>
     <text x="728" y="451" font-size="20" fill="#16364f" font-weight="400" text-anchor="middle">稳定后读三次</text>
     <text x="1030" y="417" font-size="24" fill="#2358ad" font-weight="700" text-anchor="middle">记录与清理</text>
-    <text x="1030" y="451" font-size="20" fill="#16364f" font-weight="400" text-anchor="middle">保留有效结果</text>
+    <text x="1030" y="451" font-size="20" fill="#16364f" font-weight="400" text-anchor="middle">保存结果与 JSON/CSV</text>
     <path d="M244 427 h77" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
     <path d="M535 427 h77" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
     <path d="M832 427 h77" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
@@ -59,7 +59,7 @@
     <text x="446" y="599" font-size="21" fill="#94500b" font-weight="700" text-anchor="start">带载超限</text>
     <text x="446" y="651" font-size="32" fill="#94500b" font-weight="700" text-anchor="start">11.30 V</text>
     <text x="446" y="690" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">低于下限 0.10 V，带载不合格</text>
-    <text x="446" y="723" font-size="19" fill="#415d73" font-weight="400" text-anchor="start">已完成测量  2 项</text>
+    <text x="446" y="723" font-size="19" fill="#415d73" font-weight="400" text-anchor="start">完成 2 项 · 本例不合格后结束</text>
     <rect x="808" y="562" width="352" height="186" rx="14" fill="#ffefec" stroke="none" stroke-width="1.5"/>
     <text x="830" y="599" font-size="21" fill="#a83e38" font-weight="700" text-anchor="start">带载第二次读取超时</text>
     <text x="830" y="651" font-size="32" fill="#a83e38" font-weight="700" text-anchor="start">无有效平均值</text>

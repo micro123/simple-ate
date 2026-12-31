@@ -38,4 +38,4 @@ python -B tests/studio_windows.py build-win/simple-ate.exe `
   "$env:LIBSIMPLE_SDK/bin/simple-native-devtools.exe" build-win/ui
 ```
 
-参见[验证记录](docs/reviews/m1-windows.md)、[开发计划](docs/development-plan.md)与[需求及设计](docs/README.md)。
+参见[验证记录](docs/reviews/m1-windows.md)、[开发计划](docs/development-plan.md)、[后续事项](docs/todo.md)与[需求及设计](docs/README.md)。后续先建立 libsimple 共享 SDK 消费与 Linux 基线，再按工作包设计、独立评审和实施；上述 Windows 命令仍仅表示已有原型的复跑方式。

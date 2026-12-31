@@ -6,7 +6,7 @@
 
 | 变更范围                                               | 应核对的正文                                                                                          | 可编辑原图                                         |
 | ------------------------------------------------------ | ----------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
-| Studio、Runner、程序包、公共库依赖和无界面边界         | [入口](docs/README.md)、[需求](docs/requirements.md)、[开发计划](docs/development-plan.md)            | [产品架构](docs/figures/architecture.svg)          |
+| Studio、Runner、程序包、公共库依赖和无界面边界                          | [入口](docs/README.md)、[需求](docs/requirements.md)、[开发计划](docs/development-plan.md)、[后续事项](docs/todo.md)                | [产品架构](docs/figures/architecture.svg)              |
 | 发布与启动方式、M3 测试步骤、限值、异常和清理结果      | [开发计划](docs/development-plan.md)、[验收场景](docs/acceptance.md)、[仿真](docs/simulation.md)      | [程序包与执行](docs/figures/package-execution.svg) |
 | 无状态定义、工位并发、调用隔离、调试及结果归属         | [测试项](docs/test-items.md)、[数据模型](docs/data-model.md)、[测试记录](docs/test-records.md)        | [多工位调用](docs/figures/station-calls.svg)       |
 | 台架共享、通信连接、设备会话、句柄、停止确认和资源释放 | [设备通信](docs/device-communication.md)、[台架](docs/test-bench.md)、[驱动](docs/driver-families.md) | [设备生命周期](docs/figures/device-lifecycle.svg)  |

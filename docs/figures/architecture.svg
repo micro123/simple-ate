@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 824" width="1200" height="824" role="img" aria-labelledby="title desc" font-family="Microsoft YaHei, Noto Sans CJK SC, PingFang SC, sans-serif">
   <title id="title">Studio 负责开发，Runner 独立执行</title>
-  <desc id="desc">Studio 发布同一版本程序包，GUI 与 Headless Runner 分别执行。两种入口共享执行规则，使用台架和记录能力。Headless 不依赖界面。</desc>
+  <desc id="desc">Studio 发布同一版本程序包，GUI 与 Headless Runner 分别执行。两种入口共享执行规则，使用台架和记录能力，通过 libsimple 共享 SDK 复用公开能力。Headless 不依赖界面。</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
       <path d="M0 1 L10 5 L0 9 Z" fill="#526b80"/>
@@ -52,7 +52,7 @@
     <path d="M984 498 V550" fill="none" stroke="#526b80" stroke-width="2.5" marker-end="url(#arrow)"/>
     <rect x="40" y="554" width="352" height="140" rx="14" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
     <text x="63" y="593" font-size="25" fill="#16364f" font-weight="700" text-anchor="start">台架与设备</text>
-    <text x="63" y="630" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">分配角色和端子，协调共享资源</text>
+    <text x="63" y="630" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">显式绑定角色，协调共享资源</text>
     <text x="63" y="661" font-size="20" fill="#16364f" font-weight="400" text-anchor="start">通过驱动访问设备或仿真端点</text>
     <rect x="424" y="554" width="352" height="140" rx="14" fill="#f2f6fa" stroke="none" stroke-width="1.5"/>
     <text x="447" y="593" font-size="25" fill="#16364f" font-weight="700" text-anchor="start">过程与结果</text>
@@ -66,6 +66,6 @@
   <g id="libraries">
     <rect x="40" y="728" width="1120" height="64" rx="12" fill="#e2f5ef" stroke="none" stroke-width="1.5"/>
     <text x="62" y="768" font-size="21" fill="#006e66" font-weight="700" text-anchor="start">libsimple 公开能力</text>
-    <text x="302" y="768" font-size="19" fill="#16364f" font-weight="400" text-anchor="start">执行端复用测试引擎、结果与通信。界面端按需使用 NativeGui，Headless 不加载 GUI。</text>
+    <text x="302" y="768" font-size="19" fill="#16364f" font-weight="400" text-anchor="start">共享 SDK 提供引擎、结果与通信；界面使用 NativeGui，Headless 不加载 GUI。</text>
   </g>
 </svg>
