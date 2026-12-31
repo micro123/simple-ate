@@ -6,6 +6,8 @@
 
 验收后的主库变更分别提交为 `45dcbf25`（Dock 槽位）、`aa44c209`（工作台 GCC 初始化顺序）和 `01f6c64b`（共享 SDK 入口及指南）。这些提交收录本轮已验证的源码，不将原先 dirty 构建追记为干净构建。
 
+后续为最新版Studio在同一共享SDK启用原生助手、Markdown、Crypto和Python；不新增下游专用主库构建。主库附件及统一导出更新后，ATE核心7/7再次通过，记录在 `build-linux/attachments-sdk-regression.log`。这只证明现有ATE消费回归，不改变M2未实施状态，也不把Studio附件能力记为ATE交付。
+
 ## 设计与清理
 
 独立设计评审通过后实施。按用户要求先清理 libsimple 构建，再建立共享 SDK，最后验证 Linux 基线。清理前检查进程工作目录和映射、消费者缓存及驱动运行依赖；未发现正在使用目标库文件的业务进程。保留 Studio 缓存仍引用的旧 Wayland 输入驱动，其依赖仅为系统库。
